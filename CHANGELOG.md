@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2.2] - 2026-12-11
+
 ### Added
 
 - Standard open-source project files: Code of Conduct, Security Policy, issue
@@ -20,6 +22,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The README is now an overview with links to focused documentation, and the
   documented minimum supported Rust version matches the dependency graph.
 - CI verifies rustdoc warnings, and release archives include the changelog.
+- Consolidated the release workflow so crates.io publishing runs in the same
+  job as the GitHub release, avoiding an extra runner.
+- Replaced `bincode` with `postcard` for daemon IPC framing and renamed the
+  project owner in repository metadata (`andev0x` → `anxng`).
+- Dependency updates: `gix`, `toml_edit`, `lru`, and the grouped
+  `rust-dependencies` updates.
 
 ## [1.2.1] - 2026-10-31
 
@@ -108,7 +116,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 See the [GitHub Releases](https://github.com/anxng/paneship/releases) page for
 the complete history of the 1.0.x and 0.x releases.
 
-[Unreleased]: https://github.com/anxng/paneship/compare/v1.2.1...HEAD
+[Unreleased]: https://github.com/anxng/paneship/compare/v1.2.2...HEAD
+[1.2.2]: https://github.com/anxng/paneship/compare/v1.2.1...v1.2.2
 [1.2.1]: https://github.com/anxng/paneship/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/anxng/paneship/compare/v1.1.6...v1.2.0
 [1.1.6]: https://github.com/anxng/paneship/compare/v1.1.5...v1.1.6
