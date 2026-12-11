@@ -93,7 +93,11 @@ jobs:
             bin: paneship
             native: false
           - target: x86_64-pc-windows-gnu
-            method: cross
+            # not "cross": the 0.2.5 windows-gnu image bundles a mingw-w64
+            # too old for rustc >= 1.93 std (GetHostNameW missing from
+            # ws2_32, cross-rs/cross#1754), so link the release with
+            # Ubuntu's current mingw-w64 via plain cargo instead.
+            method: mingw
             archive: zip
             bin: paneship.exe
             native: false
@@ -129,6 +133,12 @@ jobs:
         with:
           tool: cargo-zigbuild
 
+      - name: Install MinGW-w64
+        if: matrix.method == 'mingw'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gcc-mingw-w64-x86-64
+
       - name: Build (native)
         if: matrix.method == 'native'
         run: cargo build --release --locked --target ${{ matrix.target }}
@@ -136,6 +146,12 @@ jobs:
       - name: Build (cross)
         if: matrix.method == 'cross'
         run: cross build --release --locked --target ${{ matrix.target }}
+
+      - name: Build (mingw)
+        if: matrix.method == 'mingw'
+        env:
+          CARGO_TARGET_X86_64_PC_WINDOWS_GNU_LINKER: x86_64-w64-mingw32-gcc
+        run: cargo build --release --locked --target ${{ matrix.target }}
 
       - name: Build (zigbuild)
         if: matrix.method == 'zigbuild'

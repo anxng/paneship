@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2.3] - 2026-12-11
+
+### Changed
+
+- Updated the release workflow configuration.
+
 ## [1.2.2] - 2026-12-11
 
 ### Added
@@ -116,7 +122,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 See the [GitHub Releases](https://github.com/anxng/paneship/releases) page for
 the complete history of the 1.0.x and 0.x releases.
 
-[Unreleased]: https://github.com/anxng/paneship/compare/v1.2.2...HEAD
+[Unreleased]: https://github.com/anxng/paneship/compare/v1.2.3...HEAD
+[1.2.3]: https://github.com/anxng/paneship/compare/v1.2.2...v1.2.3
 [1.2.2]: https://github.com/anxng/paneship/compare/v1.2.1...v1.2.2
 [1.2.1]: https://github.com/anxng/paneship/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/anxng/paneship/compare/v1.1.6...v1.2.0
