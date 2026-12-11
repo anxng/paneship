@@ -1,5 +1,6 @@
 # will have compiled files and executables
 target/
+/dist/
 
 # Paneship is a binary crate, so Cargo.lock is committed for reproducible builds.
 

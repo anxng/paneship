@@ -19,6 +19,7 @@ exclude = [
     "/docs/",
     "/img-bugs/",
     "/target/",
+    "/dist/",
     "/Makefile",
 ]
 
