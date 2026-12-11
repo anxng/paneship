@@ -267,6 +267,20 @@ jobs:
             exit 1
           fi
 
+      # Publish to crates.io BEFORE downloading release artifacts into dist/:
+      # those untracked files would make `cargo publish` fail with a dirty
+      # working tree. The `verify` job already ran fmt/clippy/tests on this
+      # exact commit, so `--no-verify` only skips recompiling the packaged
+      # crate in a throwaway directory. `cargo package` still validates the
+      # manifest and the file list before anything is uploaded. If a later
+      # step fails and the run is retried, the exists check above skips this
+      # step and the release assets are published then.
+      - name: Publish to crates.io
+        if: steps.published.outputs.exists == 'false'
+        env:
+          CARGO_REGISTRY_TOKEN: ${{ secrets.CARGO_REGISTRY_TOKEN }}
+        run: cargo publish --locked --no-verify
+
       - name: Download artifacts
         uses: actions/download-artifact@v8
         with:
@@ -276,16 +290,6 @@ jobs:
       - name: Generate checksums
         working-directory: dist
         run: sha256sum *.tar.gz *.zip > SHA256SUMS.txt
-
-      # The `verify` job already ran fmt/clippy/tests on this exact commit, so
-      # `--no-verify` only skips recompiling the packaged crate in a throwaway
-      # directory. `cargo package` still validates the manifest and the file
-      # list before anything is uploaded.
-      - name: Publish to crates.io
-        if: steps.published.outputs.exists == 'false'
-        env:
-          CARGO_REGISTRY_TOKEN: ${{ secrets.CARGO_REGISTRY_TOKEN }}
-        run: cargo publish --locked --no-verify
 
       - name: Publish release assets
         uses: softprops/action-gh-release@v3
