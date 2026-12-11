@@ -105,16 +105,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [1.0.4] and earlier
 
-See the [GitHub Releases](https://github.com/andev0x/paneship/releases) page for
+See the [GitHub Releases](https://github.com/anxng/paneship/releases) page for
 the complete history of the 1.0.x and 0.x releases.
 
-[Unreleased]: https://github.com/andev0x/paneship/compare/v1.2.1...HEAD
-[1.2.1]: https://github.com/andev0x/paneship/compare/v1.2.0...v1.2.1
-[1.2.0]: https://github.com/andev0x/paneship/compare/v1.1.6...v1.2.0
-[1.1.6]: https://github.com/andev0x/paneship/compare/v1.1.5...v1.1.6
-[1.1.5]: https://github.com/andev0x/paneship/compare/v1.1.4...v1.1.5
-[1.1.4]: https://github.com/andev0x/paneship/compare/v1.1.3...v1.1.4
-[1.1.3]: https://github.com/andev0x/paneship/compare/v1.1.2...v1.1.3
-[1.1.2]: https://github.com/andev0x/paneship/compare/v1.1.1...v1.1.2
-[1.1.1]: https://github.com/andev0x/paneship/compare/v1.1.0...v1.1.1
-[1.1.0]: https://github.com/andev0x/paneship/compare/v1.0.4...v1.1.0
+[Unreleased]: https://github.com/anxng/paneship/compare/v1.2.1...HEAD
+[1.2.1]: https://github.com/anxng/paneship/compare/v1.2.0...v1.2.1
+[1.2.0]: https://github.com/anxng/paneship/compare/v1.1.6...v1.2.0
+[1.1.6]: https://github.com/anxng/paneship/compare/v1.1.5...v1.1.6
+[1.1.5]: https://github.com/anxng/paneship/compare/v1.1.4...v1.1.5
+[1.1.4]: https://github.com/anxng/paneship/compare/v1.1.3...v1.1.4
+[1.1.3]: https://github.com/anxng/paneship/compare/v1.1.2...v1.1.3
+[1.1.2]: https://github.com/anxng/paneship/compare/v1.1.1...v1.1.2
+[1.1.1]: https://github.com/anxng/paneship/compare/v1.1.0...v1.1.1
+[1.1.0]: https://github.com/anxng/paneship/compare/v1.0.4...v1.1.0

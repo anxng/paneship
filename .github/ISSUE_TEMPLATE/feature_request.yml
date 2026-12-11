@@ -9,8 +9,8 @@ body:
       value: |
         Thanks for helping improve Paneship. Please describe the problem first,
         then the proposed solution. Check the
-        [roadmap](https://github.com/andev0x/paneship#roadmap) and
-        [existing issues](https://github.com/andev0x/paneship/issues) before
+        [roadmap](https://github.com/anxng/paneship#roadmap) and
+        [existing issues](https://github.com/anxng/paneship/issues) before
         opening a new request.
 
   - type: checkboxes

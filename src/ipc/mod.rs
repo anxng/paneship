@@ -1,6 +1,6 @@
 //! Cross-platform IPC transport abstraction.
 //!
-//! The daemon speaks a length-prefixed bincode protocol over a platform-native
+//! The daemon speaks a length-prefixed postcard protocol over a platform-native
 //! local socket: a Unix domain socket on macOS/Linux/WSL2 and a Windows named
 //! pipe on native Windows. This module hides that difference behind the
 //! [`IpcListener`] trait plus a blocking [`ClientConnection`] used by the

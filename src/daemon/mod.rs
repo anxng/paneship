@@ -616,18 +616,18 @@ pub fn query_telemetry() -> Option<telemetry::TelemetrySnapshot> {
 }
 
 // ---------------------------------------------------------------------------
-// Framing (length-prefixed bincode)
+// Framing (length-prefixed postcard)
 // ---------------------------------------------------------------------------
 
 fn encode_message<T: Serialize>(message: &T) -> io::Result<Vec<u8>> {
-    let payload = bincode::serialize(message).map_err(to_io)?;
+    let payload = postcard::to_allocvec(message).map_err(to_io)?;
     let mut frame = Vec::with_capacity(4 + payload.len());
     frame.extend_from_slice(&(payload.len() as u32).to_be_bytes());
     frame.extend_from_slice(&payload);
     Ok(frame)
 }
 
-fn to_io(err: bincode::Error) -> io::Error {
+fn to_io(err: postcard::Error) -> io::Error {
     io::Error::new(io::ErrorKind::InvalidData, err)
 }
 
@@ -655,7 +655,7 @@ fn read_sync<R: Read, T: DeserializeOwned>(reader: &mut R) -> io::Result<T> {
     let mut buffer = Vec::new();
     read_frame(len, &mut buffer)?;
     reader.read_exact(&mut buffer)?;
-    bincode::deserialize(&buffer).map_err(to_io)
+    postcard::from_bytes(&buffer).map_err(to_io)
 }
 
 async fn write_async<W: tokio::io::AsyncWrite + Unpin, T: Serialize>(
@@ -676,7 +676,7 @@ async fn read_async<R: tokio::io::AsyncRead + Unpin, T: DeserializeOwned>(
     let mut buffer = Vec::new();
     read_frame(len, &mut buffer)?;
     reader.read_exact(&mut buffer).await?;
-    bincode::deserialize(&buffer).map_err(to_io)
+    postcard::from_bytes(&buffer).map_err(to_io)
 }
 
 #[cfg(test)]

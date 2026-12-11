@@ -39,7 +39,7 @@ flowchart LR
     end
 
     Shell -->|render / invalidate / ping| CLI
-    CLI -->|length-prefixed bincode| Accept
+    CLI -->|length-prefixed postcard| Accept
     Accept --> Handler
     Handler -->|fresh / stale| Cache
     Handler -->|enqueue refresh| Worker
@@ -95,7 +95,7 @@ The transport is a platform-native local socket:
 - User-scoped named pipe on Windows at `\\.\pipe\paneship-<user>`, with a DACL
   for the current user and remote clients rejected.
 
-Framing is a 4-byte big-endian payload length followed by a `bincode` payload.
+Framing is a 4-byte big-endian payload length followed by a `postcard` payload.
 Frames larger than **4 MiB** are rejected before allocation. Requests and
 responses are Rust enums:
 

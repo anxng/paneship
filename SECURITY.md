@@ -19,10 +19,10 @@ Security fixes are released as a new patch version and announced in
 
 Please use GitHub's private vulnerability reporting:
 
-<https://github.com/andev0x/paneship/security/advisories/new>
+<https://github.com/anxng/paneship/security/advisories/new>
 
 If private reporting is unavailable, contact the maintainer,
-[@andev0x](https://github.com/andev0x), through a private channel on GitHub and
+[@anxng](https://github.com/anxng), through a private channel on GitHub and
 ask for a secure way to send the report.
 
 A useful report includes:
@@ -77,7 +77,7 @@ Paneship is a local developer tool. It does not listen on a network interface.
 - **Windows:** the daemon uses a user-scoped named pipe,
   `\\.\pipe\paneship-<user>`, with a DACL limited to the current user and
   `PIPE_REJECT_REMOTE_CLIENTS`.
-- **Protocol:** length-prefixed `bincode` frames with a 4 MiB maximum frame
+- **Protocol:** length-prefixed `postcard` frames with a 4 MiB maximum frame
   size. The client applies short read/write timeouts.
 - **Filesystem access:** detection reads project manifests, Git metadata,
   `~/.kube/config`, and related local files. Files above the documented size

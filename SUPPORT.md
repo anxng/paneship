@@ -26,7 +26,7 @@ private environment details.
 
 ## Asking a question
 
-Use [GitHub Issues](https://github.com/andev0x/paneship/issues) for reproducible
+Use [GitHub Issues](https://github.com/anxng/paneship/issues) for reproducible
 bugs and concrete feature requests. Search existing issues first and use the
 provided templates. General usage questions are welcome when they include enough
 context to reproduce the situation.

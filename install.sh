@@ -7,7 +7,7 @@
 # published (or when `--from-source` is passed).
 #
 # Usage:
-#   curl -fsSL https://raw.githubusercontent.com/andev0x/paneship/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/anxng/paneship/main/install.sh | bash
 #   ./install.sh --from-source
 #   ./install.sh --version v1.2.1 --dir "$HOME/.local/bin"
 #
@@ -17,7 +17,7 @@
 #
 set -euo pipefail
 
-REPO="andev0x/paneship"
+REPO="anxng/paneship"
 BIN="paneship"
 VERSION="${PANESHIP_VERSION:-latest}"
 INSTALL_DIR="${PANESHIP_INSTALL_DIR:-}"

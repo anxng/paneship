@@ -26,7 +26,7 @@ By participating, you agree to follow our
 ## Ways to contribute
 
 - Report a reproducible bug with the
-  [bug report template](https://github.com/andev0x/paneship/issues/new?template=bug_report.yml).
+  [bug report template](https://github.com/anxng/paneship/issues/new?template=bug_report.yml).
 - Request a feature or describe a workflow that is slow or awkward.
 - Improve documentation, examples, or error messages.
 - Add or fix a shell integration.
@@ -36,7 +36,7 @@ By participating, you agree to follow our
 
 ## Reporting bugs
 
-Search [existing issues](https://github.com/andev0x/paneship/issues) first. A
+Search [existing issues](https://github.com/anxng/paneship/issues) first. A
 useful report includes:
 
 - A clear title and a minimal reproduction.
@@ -74,7 +74,7 @@ should be discussed in an issue before a pull request.
 ### Build and run
 
 ```bash
-git clone https://github.com/andev0x/paneship.git
+git clone https://github.com/anxng/paneship.git
 cd paneship
 cargo build
 ./target/debug/paneship render

@@ -218,6 +218,6 @@ To uninstall:
 ## Still stuck?
 
 Open an issue with the
-[bug report template](https://github.com/andev0x/paneship/issues/new?template=bug_report.yml)
+[bug report template](https://github.com/anxng/paneship/issues/new?template=bug_report.yml)
 and include the diagnostics listed there. For security problems, use the
 [security policy](../SECURITY.md) instead of a public issue.

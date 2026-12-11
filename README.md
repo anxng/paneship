@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/andev0x/description-image-archive/refs/heads/main/paneship/logo-paneship.png" width="32%" alt="Paneship Logo" />
+<img src="https://raw.githubusercontent.com/anxng/description-image-archive/refs/heads/main/paneship/logo-paneship.png" width="32%" alt="Paneship Logo" />
 
 # Paneship
 
 **A fast, high-performance shell prompt optimized for tmux and large Git repositories.**
 
 [![Crates.io](https://img.shields.io/crates/v/paneship?style=flat-square&color=orange)](https://crates.io/crates/paneship)
-[![CI](https://img.shields.io/github/actions/workflow/status/andev0x/paneship/ci.yml?branch=main&style=flat-square)](https://github.com/andev0x/paneship/actions/workflows/ci.yml)
+[![CI](https://img.shields.io/github/actions/workflow/status/anxng/paneship/ci.yml?branch=main&style=flat-square)](https://github.com/anxng/paneship/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](./LICENSE)
 [![MSRV](https://img.shields.io/badge/MSRV-1.88-blue?style=flat-square)](./Cargo.toml)
 [![Platforms](https://img.shields.io/badge/platform-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey?style=flat-square)](#requirements-and-platform-support)
-[![GitHub Stars](https://img.shields.io/github/stars/andev0x/paneship?style=flat-square&color=gold)](https://github.com/andev0x/paneship/stargazers)
+[![GitHub Stars](https://img.shields.io/github/stars/anxng/paneship?style=flat-square&color=gold)](https://github.com/anxng/paneship/stargazers)
 
 [Features](#features) • [Installation](#installation) • [Shell setup](#shell-setup) • [Configuration](#configuration) • [Architecture](#architecture) • [Benchmarks](#benchmarks) • [CLI](#cli) • [Documentation](#documentation)
 
@@ -71,7 +71,7 @@ monorepos.
 ## Demo
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/andev0x/description-image-archive/refs/heads/main/paneship/paneship.gif" width="80%" alt="Paneship demo" style="border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.15);" />
+  <img src="https://raw.githubusercontent.com/anxng/description-image-archive/refs/heads/main/paneship/paneship.gif" width="80%" alt="Paneship demo" style="border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.15);" />
 </div>
 
 ---
@@ -101,7 +101,7 @@ Downloads a prebuilt binary for your platform and falls back to building from
 source when necessary:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/andev0x/paneship/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/anxng/paneship/main/install.sh | bash
 ```
 
 Pass `--version <tag>`, `--dir <path>`, or `--from-source` to control the
@@ -120,7 +120,7 @@ cargo install paneship
 ### From source
 
 ```bash
-git clone https://github.com/andev0x/paneship.git
+git clone https://github.com/anxng/paneship.git
 cd paneship
 cargo install --locked --path .
 ```

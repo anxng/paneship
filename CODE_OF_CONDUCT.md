@@ -59,7 +59,7 @@ representative at an online or offline event.
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported to the maintainer, [@andev0x](https://github.com/andev0x), through a
+reported to the maintainer, [@anxng](https://github.com/anxng), through a
 private channel on GitHub. If you cannot reach the maintainer, use GitHub's
 [report abuse](https://github.com/contact/report-abuse) flow.
 

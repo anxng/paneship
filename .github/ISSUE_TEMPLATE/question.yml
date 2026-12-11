@@ -7,8 +7,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        Please check the [documentation](https://github.com/andev0x/paneship/tree/main/docs)
-        and [existing issues](https://github.com/andev0x/paneship/issues) first.
+        Please check the [documentation](https://github.com/anxng/paneship/tree/main/docs)
+        and [existing issues](https://github.com/anxng/paneship/issues) first.
         For a reproducible defect, use the bug report template. For security
         problems, use the Security Policy instead of a public issue.
 

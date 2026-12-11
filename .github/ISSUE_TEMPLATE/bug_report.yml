@@ -8,9 +8,9 @@ body:
     attributes:
       value: |
         Thanks for taking the time to report a bug. Please search
-        [existing issues](https://github.com/andev0x/paneship/issues) first and
+        [existing issues](https://github.com/anxng/paneship/issues) first and
         provide as much detail as you can. For security problems, use the
-        [Security Policy](https://github.com/andev0x/paneship/blob/main/SECURITY.md)
+        [Security Policy](https://github.com/anxng/paneship/blob/main/SECURITY.md)
         instead of a public issue.
 
   - type: checkboxes
