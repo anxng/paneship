@@ -24,7 +24,7 @@ exclude = [
 ]
 
 [dependencies]
-gix = "0.84"
+gix = "0.91"
 unicode-width = "0.2"
 libc = "0.2"
 terminal_size = "0.4"
